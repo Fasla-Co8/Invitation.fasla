@@ -1,0 +1,6 @@
+{
+  "name": "FASLa English Course",
+  "description": "Limited-seat English course invitation registration starting December 25.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
